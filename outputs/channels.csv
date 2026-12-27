@@ -1,0 +1,4 @@
+channel,placed_orders,completed_orders,refund_rate_pct,net_sales,gross_profit
+Web,1490,1341,4.5,328217.0,121656.99
+Mobile,1463,1311,4.78,323371.0,117761.23
+Marketplace,647,522,12.67,135872.0,50582.14
